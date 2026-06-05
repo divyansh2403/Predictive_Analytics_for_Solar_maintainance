@@ -1,3 +1,5 @@
+https://predictive-analytics-for-solar.onrender.com/
+
 # 🌞 Solar AI — Predictive Maintenance & Anomaly Detection for Solar Plants
 
 <div align="center">
